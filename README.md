@@ -82,7 +82,8 @@
 * Improving **Data Structures & Algorithms**
 * Learning **Backend Development (Java / Spring Boot)**
 * Practicing **Interview Questions**
-
+* Learning **Data Analysis (Excel, PowerBI, Python, SQL)**
+* Did an One Month Contractual Job on **Data and Quality Analyst (Research based)**
 ---
 
 ## 📫 Connect with Me
